@@ -177,7 +177,7 @@ The resulting .ipa looks like this:
     - tensy - The Mach-O binary
 ```
 
-When signing a proper iOS app, you'll be having more stuff in it, but for the rest of us this is about as far as you'll get.
+When properly signing an iOS app for the App Store, there will be some more files, but that is the bare minimum structure of an unsigned iOS app.
 
 Once I had gotten this build and packaging step all written down [into a Bash script](https://github.com/rollerozxa/tensy/blob/master/packaging/build-ios.sh), I could then set up [a GitHub Actions workflow](https://github.com/rollerozxa/tensy/blob/master/.github/workflows/ios.yml) on a macOS runner to build the app with the latest version of Xcode using the script!
 
